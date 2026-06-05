@@ -1,0 +1,32 @@
+{
+  "mode": "stationary_review",
+  "transform_mode": "affine",
+  "aria_csv": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/aria/aria_eye_20260504_201809/gaze_stream.csv",
+  "aria_video": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/aria/aria_eye_20260504_201809/rgb_overlay.avi",
+  "rosbag_dir": "/home/aryan/Downloads/AV_ROSBags/rosbag2_2026_05_04-20_17_45",
+  "ros_image_topic": "/flir_camera/image_raw",
+  "ros_frame_size": [
+    1024,
+    768
+  ],
+  "mapped_csv": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/gaze_stream_affine_mapped.csv",
+  "rosbag_overlay_video": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/rosbag_overlay_affine.avi",
+  "side_by_side_video": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/aria_ros_side_by_side_affine.mp4",
+  "side_by_side_pairing": "timestamp_synced_v2",
+  "sync_basis": "epoch",
+  "sync_tolerance_s": 0.5,
+  "mapped_time_offset_s": 0.09,
+  "debug_eye_x": false,
+  "aria_rgb_manifest_frames": 1424,
+  "stable_segments_csv": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/stable_eye_segments.csv",
+  "stable_segment_count": 59,
+  "stable_dot": "eye",
+  "stable_max_step_px": 35.0,
+  "stable_min_duration_s": 0.6,
+  "stable_min_samples": 5,
+  "auto_affine_enabled": true,
+  "auto_affine_report": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/auto_affine_report.json",
+  "auto_affine_best_time_offset_s": 0.09,
+  "auto_affine_median_holdout_error_px": 353.30541658263616,
+  "auto_affine_direction_agreement": 1.0
+}

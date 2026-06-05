@@ -1,0 +1,12 @@
+aria_teleop/aria_env/lib/python3.10/site-packages/aria/libsdk_core.so filter=lfs diff=lfs merge=lfs -text
+aria_teleop/aria_env/lib/python3.10/site-packages/rerun_bindings/rerun_bindings.abi3.so filter=lfs diff=lfs merge=lfs -text
+aria_teleop/aria_env/lib/python3.10/site-packages/aria/aria-cli filter=lfs diff=lfs merge=lfs -text
+aria_teleop/aria_env/lib/python3.10/site-packages/cv2/cv2.abi3.so filter=lfs diff=lfs merge=lfs -text
+aria_teleop/aria_env/lib/python3.10/site-packages/depthai.libs/libdepthaicore-98229abc.so filter=lfs diff=lfs merge=lfs -text
+aria_teleop/aria_env/lib/python3.10/site-packages/aria/aria_gen2_cli filter=lfs diff=lfs merge=lfs -text
+aria_teleop/aria_env/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2 filter=lfs diff=lfs merge=lfs -text
+aria_teleop/Bag_outputs/**/*.db3 filter=lfs diff=lfs merge=lfs -text
+aria_teleop/recordings/**/*.avi filter=lfs diff=lfs merge=lfs -text
+aria_teleop/recordings/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+aria_teleop/aria_env/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so filter=lfs diff=lfs merge=lfs -text
+aria_teleop/aria_env/lib/python3.10/site-packages/rerun_sdk/rerun_cli/rerun filter=lfs diff=lfs merge=lfs -text

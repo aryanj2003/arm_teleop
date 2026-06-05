@@ -1,0 +1,6 @@
+#!/home/aryan/cartron/aria_env/bin/python
+import sys
+from aria.__gen2_cli__ import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())

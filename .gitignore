@@ -6,10 +6,8 @@ __pycache__/
 *.pyc
 
 # Local environments
-aria_teleop/aria_env/
 .venv/
 venv/
 
 # Generated recordings and bag outputs
-aria_teleop/Bag_outputs/
-aria_teleop/recordings/
+aria_teleop/Bag_outputs/case1_webcam_bag_20260429_105705/case1_webcam_bag_20260429_105705_0.db3

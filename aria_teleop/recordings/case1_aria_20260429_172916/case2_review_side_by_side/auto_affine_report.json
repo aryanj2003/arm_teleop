@@ -1,0 +1,30 @@
+{
+  "best_time_offset_s": -0.12,
+  "median_holdout_error_px": 30.746531664938747,
+  "mean_holdout_error_px": 34.93808440126471,
+  "direction_agreement": 0.8571428571428571,
+  "transform": {
+    "matrix": [
+      [
+        0.6162913442435283,
+        -0.19668572064376513
+      ],
+      [
+        0.09159872207128855,
+        0.5799099720679017
+      ],
+      [
+        -32.067092686595224,
+        -11.978748162807852
+      ]
+    ],
+    "description": "auto-affine-fallback pairs=9 rmse=1.84px",
+    "rmse_px": 1.8369184519495856
+  },
+  "fitted_pair_count": 9,
+  "temporal_scan_csv": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/auto_affine_temporal_scan.csv",
+  "frame_samples_csv": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/auto_affine_frame_samples.csv",
+  "point_records_csv": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/auto_affine_point_records.csv",
+  "train_points_csv": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/auto_affine_train_points.csv",
+  "holdout_eval_csv": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/auto_affine_holdout_eval.csv"
+}

@@ -1,0 +1,30 @@
+{
+  "best_time_offset_s": 0.09,
+  "median_holdout_error_px": 353.30541658263616,
+  "mean_holdout_error_px": 268.1772936737591,
+  "direction_agreement": 1.0,
+  "transform": {
+    "matrix": [
+      [
+        0.602193369650363,
+        -0.2890817125362258
+      ],
+      [
+        0.46236070402774976,
+        -2.0890076518199656
+      ],
+      [
+        -291.9761891223778,
+        2301.836921964999
+      ]
+    ],
+    "description": "auto-affine-fallback pairs=3 rmse=0.00px",
+    "rmse_px": 2.312855928573375e-13
+  },
+  "fitted_pair_count": 3,
+  "temporal_scan_csv": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/auto_affine_temporal_scan.csv",
+  "frame_samples_csv": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/auto_affine_frame_samples.csv",
+  "point_records_csv": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/auto_affine_point_records.csv",
+  "train_points_csv": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/auto_affine_train_points.csv",
+  "holdout_eval_csv": "/home/aryan/cartron/recordings/preflight_aria_20260504_201746/stationary_review_epoch_affine/auto_affine_holdout_eval.csv"
+}

@@ -1,0 +1,32 @@
+{
+  "mode": "stationary_review",
+  "transform_mode": "affine",
+  "aria_csv": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/aria/aria_eye_20260429_172939/gaze_stream.csv",
+  "aria_video": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/aria/aria_eye_20260429_172939/rgb_overlay.avi",
+  "rosbag_dir": "/home/aryan/cartron/case2_bag_output/case2_bag_output_20260429_192942",
+  "ros_image_topic": "/cam_0/image_raw",
+  "ros_frame_size": [
+    1024,
+    768
+  ],
+  "mapped_csv": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/gaze_stream_affine_mapped.csv",
+  "rosbag_overlay_video": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/rosbag_overlay_affine.avi",
+  "side_by_side_video": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/aria_ros_side_by_side_affine.mp4",
+  "side_by_side_pairing": "timestamp_synced_v2",
+  "sync_basis": "epoch",
+  "sync_tolerance_s": 0.5,
+  "mapped_time_offset_s": -0.12,
+  "debug_eye_x": false,
+  "aria_rgb_manifest_frames": 297,
+  "stable_segments_csv": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/stable_eye_segments.csv",
+  "stable_segment_count": 14,
+  "stable_dot": "eye",
+  "stable_max_step_px": 35.0,
+  "stable_min_duration_s": 0.6,
+  "stable_min_samples": 5,
+  "auto_affine_enabled": true,
+  "auto_affine_report": "/home/aryan/cartron/recordings/case1_aria_20260429_172916/case2_review_side_by_side/auto_affine_report.json",
+  "auto_affine_best_time_offset_s": -0.12,
+  "auto_affine_median_holdout_error_px": 30.746531664938747,
+  "auto_affine_direction_agreement": 0.8571428571428571
+}

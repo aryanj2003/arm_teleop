@@ -1,0 +1,15 @@
+.agents/
+.codex/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local environments
+aria_teleop/aria_env/
+.venv/
+venv/
+
+# Generated recordings and bag outputs
+aria_teleop/Bag_outputs/
+aria_teleop/recordings/
